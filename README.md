@@ -37,6 +37,6 @@ The portfolio demonstrates practical implementations, experiments, code, results
 Each laboratory has a separate folder containing its practical documentation, implementation files, and supporting evidence.
 
 ## Author
-Student Name: [Your Name]
+Student Name: P A T M Jayalath
 
 Module: Large Language Models and Generative AI
